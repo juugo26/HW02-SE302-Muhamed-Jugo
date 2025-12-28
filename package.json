@@ -1,0 +1,15 @@
+{
+  "name": "se302-homework02",
+  "version": "1.0.0",
+  "description": "Playwright tests for SweetShop website - SE302 Homework 02",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report"
+  },
+  "author": "Muhamed Jugo",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
